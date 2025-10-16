@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_gradient"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/tvTitulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sensores del Dispositivo"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="@color/cardBackground"
+        android:gravity="center"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="20dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:overScrollMode="never">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <include layout="@layout/item_sensor" android:id="@+id/cardAcelerometro" />
+            <include layout="@layout/item_sensor" android:id="@+id/cardGiroscopio" />
+            <include layout="@layout/item_sensor" android:id="@+id/cardMagnetometro" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
